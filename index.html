@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maliq Footwear</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #f5e6d8 0%, #b55b22 100%);
+      color: #2f1b12;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+      overflow: hidden;
+      border: 3px solid #c65d1b;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #6d2f12, #d66a1f);
+      color: white;
+      padding: 36px 28px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    .section {
+      padding: 28px;
+    }
+
+    .section h2 {
+      color: #9b3e11;
+      margin-bottom: 14px;
+      font-size: 1.3rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .product-item {
+      background: #fff4ec;
+      border: 1px solid #efc4a6;
+      border-radius: 14px;
+      padding: 14px;
+      text-align: center;
+      font-weight: bold;
+      color: #6d2f12;
+    }
+
+    .info-box {
+      background: #fff9f5;
+      border: 1px solid #efc4a6;
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 16px;
+      line-height: 1.7;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #9b3e11;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .btn {
+      flex: 1 1 200px;
+      text-decoration: none;
+      text-align: center;
+      padding: 14px 18px;
+      border-radius: 14px;
+      font-weight: bold;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #c65d1b;
+      color: white;
+    }
+
+    .btn-secondary {
+      background: #fff4ec;
+      color: #6d2f12;
+      border: 1px solid #efc4a6;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px 28px 30px;
+      color: #5a3a2b;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="hero">
+      <h1>Maliq Footwear</h1>
+      <p>Step up your style with quality footwear and fashion accessories.</p>
+    </div>
+
+    <div class="section">
+      <h2>Our Services</h2>
+      <div class="products">
+        <div class="product-item">Slippers</div>
+        <div class="product-item">Sandals</div>
+        <div class="product-item">Belts</div>
+        <div class="product-item">Bags</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Business Information</h2>
+      <div class="info-box">
+        <div><span class="label">Location:</span> Abule Egba, Lagos, Nigeria</div>
+        <div><span class="label">Phone 1:</span> <a href="tel:08022750131">08022750131</a></div>
+        <div><span class="label">Phone 2:</span> <a href="tel:07073451361">07073451361</a></div>
+        <div><span class="label">Order Method:</span> Visit our store today or send us a DM to place your order.</div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://wa.me/2348022750131" target="_blank">Chat on WhatsApp</a>
+        <a class="btn btn-secondary" href="https://maps.google.com/?q=Abule+Egba,+Lagos,+Nigeria" target="_blank">Open Location</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>About Maliq Footwear</h2>
+      <div class="info-box">
+        Maliq Footwear offers stylish and quality fashion items for customers who want a clean, polished look. Scan this card anytime to view our contact details and connect with us instantly.
+      </div>
+    </div>
+
+    <div class="footer">
+      Maliq Footwear &mdash; Digital Business Card
+    </div>
+  </div>
+</body>
+</html>
